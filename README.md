@@ -10,13 +10,22 @@ Estimar de manera referencial el puntaje promedio SIMCE de Matemática de cuarto
 - Predictores base: `cod_reg_rbd`, `cod_depe1`, `cod_rural_rbd`, `cod_grupo`; comuna (`cod_com_rbd`) candidata.
 - Base original: 7.143 × 42; cohorte principal: 6.524; sensibilidad: 6.579. Los criterios y limitaciones están documentados.
 
+## Instalación del proyecto
+
+Clona el repositorio y entra en la carpeta del proyecto:
+
+```powershell
+git clone https://github.com/felipeandrespalmabarrientos-cpu/MCDI504-Machine-Learning-I-grupo-7.git
+cd MCDI504-Machine-Learning-I-grupo-7
+
 ## Reproducir con el entorno existente (Windows / VS Code)
-Desde la raíz del repositorio, tras actualizar con `git pull`:
+
+Desde PowerShell, abre la carpeta raíz del proyecto y ejecuta:
+
 ```powershell
+py -m venv .venv
+.\.venv\Scripts\python.exe -m pip install --upgrade pip
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
-```
-Abrir `notebooks/F1_Definición.ipynb`, seleccionar el kernel de **.venv** y ejecutar todas las celdas en orden. Si el kernel no aparece:
-```powershell
 .\.venv\Scripts\python.exe -m ipykernel install --user --name mcdi504-grupo7 --display-name "Python (.venv MCDI504)"
 ```
 No es necesario recrear el venv existente. Python 3.12–3.14 según compatibilidad de dependencias; versiones de la ejecución de referencia en `outputs/tables/ejecucion_f1.json`. El notebook regenera los resultados sin editar raw.
