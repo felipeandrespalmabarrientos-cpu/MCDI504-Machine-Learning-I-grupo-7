@@ -17,6 +17,7 @@ Clona el repositorio y entra en la carpeta del proyecto:
 ```powershell
 git clone https://github.com/felipeandrespalmabarrientos-cpu/MCDI504-Machine-Learning-I-grupo-7.git
 cd MCDI504-Machine-Learning-I-grupo-7
+```
 
 ## Reproducir con el entorno existente (Windows / VS Code)
 
