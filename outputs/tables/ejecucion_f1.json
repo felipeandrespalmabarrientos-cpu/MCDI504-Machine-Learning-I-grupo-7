@@ -1,0 +1,41 @@
+{
+  "archivo": "data/raw/simce4b2025_rbd_final.csv",
+  "sha256": "abceb8147e9fcbff0289891c2b9c6149fef8cd27f68953dc6f7c178efe3bcecd",
+  "filas_original": 7143,
+  "columnas_original": 42,
+  "duplicados_exactos": 0,
+  "rbd_duplicados": 0,
+  "n_cohorte": 6524,
+  "n_sensibilidad": 6579,
+  "n_predictores_base": 4,
+  "predictores_base": [
+    "cod_reg_rbd",
+    "cod_depe1",
+    "cod_rural_rbd",
+    "cod_grupo"
+  ],
+  "predictor_candidato": "cod_com_rbd",
+  "objetivo": "prom_mate4b_rbd",
+  "resumen_principal": {
+    "n": 6524.0,
+    "media": 254.69711833231148,
+    "mediana": 254.0,
+    "de": 25.628896486095424,
+    "min": 152.0,
+    "q1": 237.0,
+    "q3": 272.0,
+    "max": 341.0
+  },
+  "exclusiones": {
+    "Noaplica distinto de 0 o ausente": 114,
+    "Puntaje ausente/no numérico": 450,
+    "Puntaje con marca": 55,
+    "Incluido": 6524
+  },
+  "python": "3.12.16",
+  "pandas": "2.2.3",
+  "numpy": "2.3.5",
+  "matplotlib": "3.10.8",
+  "scikit_learn": "1.8.0",
+  "modelos_entrenados": 0
+}

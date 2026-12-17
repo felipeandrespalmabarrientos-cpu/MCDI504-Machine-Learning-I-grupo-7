@@ -1,35 +1,37 @@
 # SIMCE Machine Learning — Grupo 7
 
-Magíster en Ciencia de Datos e Inteligencia Artificial · MCDI504 · Fase 1
+Magíster en Ciencia de Datos e Inteligencia Artificial · MCDI504 · Sumativa 1 (Fase 1)
 
-## Alcance actual
-Base reproducible para cargar y explorar el dataset original SIMCE 4.º básico. La problemática, variable objetivo y tipo de modelamiento se definirán con el grupo. No se entrena ningún modelo ni se modifica el archivo original en esta etapa.
+## Problema y alcance
+Estimar de manera referencial el puntaje promedio SIMCE de Matemática de cuarto básico de establecimientos chilenos a partir de características territoriales, administrativas y socioeconómicas (año 2025), para apoyar la planificación de nuevos establecimientos. Regresión supervisada; **F1 no incluye entrenamiento de modelos**.
 
-## Datos
-Archivo esperado: `data/raw/simce4b2025_rbd_final.csv`.
-Repositorio previo de referencia: https://github.com/jorge170102/f1_s01_evaluacion_entregable_grupo7
-Ruta previa: `data/raw/simce4b2025_rbd_final.csv`.
-Dimensiones históricas reportadas: 7.143 filas × 42 columnas. Confirmar con el archivo real y registrar la procedencia original (fuente, versión y condiciones de uso) antes de publicar los datos.
+- Unidad: establecimiento (RBD), igual ponderación.
+- Objetivo: `prom_mate4b_rbd`.
+- Predictores base: `cod_reg_rbd`, `cod_depe1`, `cod_rural_rbd`, `cod_grupo`; comuna (`cod_com_rbd`) candidata.
+- Base original: 7.143 × 42; cohorte principal: 6.524; sensibilidad: 6.579. Los criterios y limitaciones están documentados.
 
-El ZIP inicial no incluye el CSV. Si ya tienes una copia local, colócala en `data/raw/`. Alternativamente, desde PowerShell, ejecuta `powershell -ExecutionPolicy Bypass -File .\scripts\importar_dataset.ps1` para copiar el archivo desde un clon temporal del repositorio anterior (requiere Git, red y acceso al repo). El script no sobrescribe el archivo existente. Si los datos no se pueden redistribuir, no los incluyas en el push; añade una regla de exclusión y documenta la obtención.
-
-## Entorno (Windows / VS Code)
-
+## Reproducir con el entorno existente (Windows / VS Code)
+Desde la raíz del repositorio, tras actualizar con `git pull`:
 ```powershell
-py -3.14 -m venv .venv
-.\.venv\Scripts\python.exe -m pip install --upgrade pip
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 ```
+Abrir `notebooks/F1_Definición.ipynb`, seleccionar el kernel de **.venv** y ejecutar todas las celdas en orden. Si el kernel no aparece:
+```powershell
+.\.venv\Scripts\python.exe -m ipykernel install --user --name mcdi504-grupo7 --display-name "Python (.venv MCDI504)"
+```
+No es necesario recrear el venv existente. Python 3.12–3.14 según compatibilidad de dependencias; versiones de la ejecución de referencia en `outputs/tables/ejecucion_f1.json`. El notebook regenera los resultados sin editar raw.
 
-Si Python 3.14 o alguna dependencia no está disponible en el equipo, utilizar Python 3.12 o 3.13 con los mismos pasos. Abrir `notebooks/F1_Definición.ipynb`, seleccionar el kernel `.venv` y ejecutar todas las celdas.
+## Contenido de la entrega
+| Archivo/ruta | Evidencia |
+|---|---|
+| [Informe PDF](MCDI504_S1_1_GRUPO7.pdf) | Entregable institucional |
+| [Informe editable](MCDI504_S1_1_GRUPO7.docx) | Fuente Word |
+| [Notebook F1](notebooks/F1_Definición.ipynb) | Problema, objetivos, diagnóstico, EDA, X/y y flujo KDD |
+| `data/raw/` | Archivo fuente ya incorporado |
+| `data/processed/simce_f1_cohorte.csv` | Cohorte analítica no codificada |
+| `outputs/figures/` y `outputs/tables/` | Evidencias y registro de ejecución |
+| [Decisiones](docs/decisiones_tecnicas.md) | Registro y limitaciones |
+| [Rúbrica](docs/rubrica_f1.md) | Trazabilidad de los 13 criterios |
+| [Hoja de ruta](ROADMAP.md) | Estado F1 y continuidad |
 
-## Estructura
-- `data/raw/`: datos originales, sin editar.
-- `data/processed/`: futuras transformaciones específicas para ML.
-- `notebooks/`: notebook de definición y diagnóstico inicial.
-- `docs/`: registro de decisiones técnicas e informe posterior.
-- `outputs/`: resultados reproducibles.
-- `scripts/`: importación del dataset desde el proyecto previo.
-
-## Pendientes
-Confirmar problemática, variable objetivo, predictores disponibles en el momento de predicción y diccionario de datos. Definir estrategia de validación y prevención de fuga de información antes de ajustar modelos. Registrar versiones exactas de dependencias después de instalar en el entorno real.
+Fuente del CSV: [Agencia de Calidad de la Educación](https://informacionestadistica.agenciaeducacion.cl/#/bases), archivo del grupo `v22025` con fecha 20260622. Se conserva íntegro; confirmar la glosa oficial y condiciones de reutilización antes de fases posteriores. 

@@ -1,0 +1,43 @@
+﻿variable,descripcion,tipo_semantico,dtype,nulos,nulos_pct,distintos,rol
+rbd,Identificador del establecimiento,Identificador,int64,0,0.0,7143,Auditoría; no predictor
+dvrbd,Dígito verificador,Identificador,int64,0,0.0,10,"Excluir: identificador, redundante o metadato"
+nom_rbd,Nombre del establecimiento,Texto/metadato,object,0,0.0,6563,"Excluir: identificador, redundante o metadato"
+cod_reg_rbd,Código de región,Categórica (código),int64,0,0.0,16,Predictor base
+nom_reg_rbd,Nombre de región,Texto/metadato,object,0,0.0,16,"Excluir: identificador, redundante o metadato"
+cod_pro_rbd,Código de provincia,Categórica (código),int64,0,0.0,56,"Excluir: identificador, redundante o metadato"
+nom_pro_rbd,Nombre de provincia,Texto/metadato,object,0,0.0,56,"Excluir: identificador, redundante o metadato"
+cod_com_rbd,Código de comuna,Categórica (código),int64,0,0.0,344,Predictor candidato
+nom_com_rbd,Nombre de comuna,Texto/metadato,object,0,0.0,344,"Excluir: identificador, redundante o metadato"
+cod_deprov_rbd,Código de departamento provincial,Categórica (código),int64,0,0.0,44,"Excluir: identificador, redundante o metadato"
+nom_deprov_rbd,Nombre de departamento provincial,Texto/metadato,object,0,0.0,44,"Excluir: identificador, redundante o metadato"
+cod_depe1,Código de dependencia administrativa (detalle),Categórica (código),int64,0,0.0,6,Predictor base
+cod_depe2,Código de dependencia administrativa (agregada),Categórica (código),int64,0,0.0,4,"Excluir: identificador, redundante o metadato"
+cod_grupo,Código de grupo socioeconómico,Categórica (código),float64,114,1.6,5,Predictor base
+cod_rural_rbd,Código de ruralidad,Categórica (código),int64,0,0.0,2,Predictor base
+nalu_lect4b_rbd,Número de alumnos evaluados de Lectura,Conteo,int64,0,0.0,173,"Excluir: resultado contemporáneo, derivado o cobertura"
+nalu_mate4b_rbd,Número de alumnos evaluados de Matemática,Conteo,int64,0,0.0,181,"Excluir: resultado contemporáneo, derivado o cobertura"
+prom_lect4b_rbd,Puntaje promedio de Lectura,Cuantitativa,float64,564,7.9,171,"Excluir: resultado contemporáneo, derivado o cobertura"
+prom_mate4b_rbd,Puntaje promedio de Matemática,Cuantitativa,float64,564,7.9,172,Objetivo
+dif_lect4b_rbd,Diferencia de puntaje de Lectura,Cuantitativa,float64,1816,25.42,148,"Excluir: resultado contemporáneo, derivado o cobertura"
+dif_mate4b_rbd,Diferencia de puntaje de Matemática,Cuantitativa,float64,1791,25.07,137,"Excluir: resultado contemporáneo, derivado o cobertura"
+difgru_lect4b_rbd,Diferencia respecto al grupo de Lectura,Cuantitativa,float64,1579,22.11,131,"Excluir: resultado contemporáneo, derivado o cobertura"
+difgru_mate4b_rbd,Diferencia respecto al grupo de Matemática,Cuantitativa,float64,1553,21.74,135,"Excluir: resultado contemporáneo, derivado o cobertura"
+sigdif_lect4b_rbd,Código de significancia de diferencia de Lectura,Categórica (código),float64,1816,25.42,3,"Excluir: resultado contemporáneo, derivado o cobertura"
+sigdif_mate4b_rbd,Código de significancia de diferencia de Matemática,Categórica (código),float64,1791,25.07,3,"Excluir: resultado contemporáneo, derivado o cobertura"
+siggru_lect4b_rbd,Código de significancia respecto al grupo de Lectura,Categórica (código),float64,1579,22.11,3,"Excluir: resultado contemporáneo, derivado o cobertura"
+siggru_mate4b_rbd,Código de significancia respecto al grupo de Matemática,Categórica (código),float64,1553,21.74,3,"Excluir: resultado contemporáneo, derivado o cobertura"
+marca_lect4b_rbd,Marca de resultado de Lectura,Categórica (código),float64,6614,92.59,2,"Excluir: resultado contemporáneo, derivado o cobertura"
+marca_mate4b_rbd,Marca de resultado de Matemática,Categórica (código),float64,6638,92.93,2,Auditoría; no predictor
+marcadif_lect4b_rbd,Marca de diferencia de Lectura,Categórica (código),float64,5441,76.17,2,"Excluir: resultado contemporáneo, derivado o cobertura"
+marcadif_mate4b_rbd,Marca de diferencia de Matemática,Categórica (código),float64,5466,76.52,2,"Excluir: resultado contemporáneo, derivado o cobertura"
+palu_eda_ins_lect4b_rbd,Porcentaje de alumnos en nivel insuficiente de Lectura,Cuantitativa,float64,2030,28.42,569,"Excluir: resultado contemporáneo, derivado o cobertura"
+palu_eda_ele_lect4b_rbd,Porcentaje de alumnos en nivel elemental de Lectura,Cuantitativa,float64,2030,28.42,376,"Excluir: resultado contemporáneo, derivado o cobertura"
+palu_eda_ade_lect4b_rbd,Porcentaje de alumnos en nivel adecuado de Lectura,Cuantitativa,float64,2030,28.42,661,"Excluir: resultado contemporáneo, derivado o cobertura"
+palu_eda_ins_mate4b_rbd,Porcentaje de alumnos en nivel insuficiente de Matemática,Cuantitativa,float64,2029,28.41,695,"Excluir: resultado contemporáneo, derivado o cobertura"
+palu_eda_ele_mate4b_rbd,Porcentaje de alumnos en nivel elemental de Matemática,Cuantitativa,float64,2029,28.41,458,"Excluir: resultado contemporáneo, derivado o cobertura"
+palu_eda_ade_mate4b_rbd,Porcentaje de alumnos en nivel adecuado de Matemática,Cuantitativa,float64,2029,28.41,650,"Excluir: resultado contemporáneo, derivado o cobertura"
+noaplica,Código de no aplicación; se conserva para auditoría,Categórica (código),int64,0,0.0,4,Auditoría; no predictor
+codigo_bbdd,Versión registrada de la base,Texto/metadato,object,0,0.0,1,"Excluir: identificador, redundante o metadato"
+fecha_bbdd,Fecha registrada de la base,Texto/metadato,int64,0,0.0,1,"Excluir: identificador, redundante o metadato"
+grado,Grado evaluado,Texto/metadato,object,0,0.0,1,"Excluir: identificador, redundante o metadato"
+agno,Año evaluado,Texto/metadato,int64,0,0.0,1,"Excluir: identificador, redundante o metadato"
